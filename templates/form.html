@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Performance Form</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="form-container">
+
+    <div class="form-card">
+        <h2>🎓 Student Performance Form</h2>
+        <p class="subtitle">Enter Last Semester Grades</p>
+
+        <form action="/result" method="POST">
+
+            <div class="input-group">
+                <label>Full Name</label>
+                <input type="text" name="name" required>
+            </div>
+
+            <div class="input-group">
+                <label>Roll Number</label>
+                <input type="text" name="roll" required>
+            </div>
+
+            <div class="input-group full-width">
+                <label>Computer Science (Compulsory)</label>
+                <select name="cs" required>
+                    <option value="">Select Grade</option>
+                    <option>O</option><option>A+</option><option>A</option>
+                    <option>B+</option><option>B</option>
+                    <option>C</option><option>P</option><option>F</option>
+                </select>
+            </div>
+
+            <div class="input-group">
+                <label>Select Subject 1</label>
+                <select name="sub1" required>
+                    <option>Botany</option>
+                    <option>Chemistry</option>
+                    <option>Electronics</option>
+                    <option>EVS</option>
+                    <option>Hindi</option>
+                    <option>IT</option>
+                    <option>Marathi</option>
+                    <option>Math</option>
+                    <option>Physics</option>
+                    <option>Stat</option>
+                    <option>Zoology</option>
+                </select>
+            </div>
+
+            <div class="input-group">
+                <label>Subject 1 Grade</label>
+                <select name="sub1_grade" required>
+                    <option>O</option><option>A+</option><option>A</option>
+                    <option>B+</option><option>B</option>
+                    <option>C</option><option>P</option><option>F</option>
+                </select>
+            </div>
+
+            <div class="input-group">
+                <label>Select Subject 2</label>
+                <select name="sub2" required>
+                    <option>Botany</option>
+                    <option>Chemistry</option>
+                    <option>Electronics</option>
+                    <option>EVS</option>
+                    <option>Hindi</option>
+                    <option>IT</option>
+                    <option>Marathi</option>
+                    <option>Math</option>
+                    <option>Physics</option>
+                    <option>Stat</option>
+                    <option>Zoology</option>
+                </select>
+            </div>
+
+            <div class="input-group">
+                <label>Subject 2 Grade</label>
+                <select name="sub2_grade" required>
+                    <option>O</option><option>A+</option><option>A</option>
+                    <option>B+</option><option>B</option>
+                    <option>C</option><option>P</option><option>F</option>
+                </select>
+            </div>
+
+            <div class="full-width">
+                <button type="submit" class="btn-submit">
+                    Analyze Performance
+                </button>
+            </div>
+
+        </form>
+    </div>
+
+</div>
+
+</body>
+</html>

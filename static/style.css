@@ -1,0 +1,176 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    background-color: #F5F7FA;
+}
+
+/* HERO SECTION */
+.hero {
+    background: linear-gradient(to right, #2C3E50, #18BC9C);
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.hero h1 {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+/* BUTTON */
+.btn {
+    background-color: #18BC9C;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 25px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #2C3E50;
+}
+
+/* FEATURES SECTION */
+.features {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 50px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    width: 250px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+/* RESULT PAGE */
+.result-container {
+    width: 60%;
+    margin: 40px auto;
+    text-align: center;
+}
+
+.info-card, .suggestion-card, .tips-card {
+    background: white;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+}
+
+/* PROGRESS BAR */
+.progress-bar {
+    background: #ddd;
+    border-radius: 20px;
+    overflow: hidden;
+    height: 25px;
+}
+
+.progress-fill {
+    background: #18BC9C;
+    height: 100%;
+    color: white;
+    text-align: center;
+    line-height: 25px;
+}
+
+/* THANK YOU */
+.thankyou {
+    margin-top: 30px;
+    padding: 20px;
+    background: #2C3E50;
+    color: white;
+    border-radius: 10px;
+}
+/* FORM PAGE STYLING */
+
+.form-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px 20px;
+}
+
+.form-card {
+    background: white;
+    width: 700px;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0px 8px 20px rgba(0,0,0,0.1);
+}
+
+.form-card h2 {
+    text-align: center;
+    color: #2C3E50;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #777;
+    margin-bottom: 30px;
+}
+
+form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.full-width {
+    grid-column: span 2;
+}
+
+label {
+    margin-bottom: 5px;
+    font-weight: 600;
+    color: #2C3E50;
+}
+
+input, select {
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    transition: 0.3s;
+    font-size: 14px;
+}
+
+input:focus, select:focus {
+    border-color: #18BC9C;
+    outline: none;
+    box-shadow: 0px 0px 5px rgba(24,188,156,0.5);
+}
+
+.btn-submit {
+    background: linear-gradient(to right, #18BC9C, #2C3E50);
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.btn-submit:hover {
+    transform: scale(1.05);
+}

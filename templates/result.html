@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Performance Result</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="result-container">
+
+<h2>📊 Performance Report</h2>
+
+<div class="info-card">
+    <p><strong>Name:</strong> {{ name }}</p>
+    <p><strong>Average Grade Point:</strong> {{ average }}</p>
+    <p><strong>Performance Level:</strong> {{ performance }}</p>
+</div>
+
+<div class="progress-section">
+    <h3>Overall Performance</h3>
+    <div class="progress-bar">
+        <div class="progress-fill" style="width: {{ average * 10 }}%;">
+            {{ average }}/10
+        </div>
+    </div>
+</div>
+
+<div class="chart-section">
+    <img src="{{ url_for('static', filename='chart.png') }}" width="450">
+</div>
+
+<div class="suggestion-card">
+    <h3>🎯 Academic Suggestion</h3>
+    <p>{{ suggestion }}</p>
+</div>
+
+<div class="tips-card">
+    <h3>🚀 Improvement Tips</h3>
+    <ul>
+        <li>Revise weak subjects regularly</li>
+        <li>Practice previous year papers</li>
+        <li>Maintain daily study schedule</li>
+        <li>Clear doubts immediately</li>
+    </ul>
+</div>
+
+<div class="thankyou">
+    <h3>Thank You, {{ name }}! 🙌</h3>
+    <p>Best Luck for your Bright Future 🌟</p>
+</div>
+
+<a href="/form" class="btn">Analyze Another Student</a>
+
+</div>
+
+</body>
+</html>
